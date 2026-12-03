@@ -1,4 +1,4 @@
-# PhytoCoreAi
+# PhytoCareAi
 
 ### AI-Powered Sapling Identification, Growth Assessment & Disease Diagnosis
 
